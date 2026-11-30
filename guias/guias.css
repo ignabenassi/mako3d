@@ -101,6 +101,7 @@ a.pick b{font-size:1.05rem;}
 .figure img{width:100%;aspect-ratio:16/9;object-fit:cover;}
 .figure-vertical{max-width:380px;margin-left:auto;margin-right:auto;}
 .figure-vertical img{aspect-ratio:4/5;height:auto;}
+.illus svg{display:block;width:100%;height:auto;background:#f7f9fc;}
 .figure figcaption{padding:12px 16px;font-size:.88rem;color:var(--dim);}
 
 /* tarjetas de material / opciones */
@@ -130,6 +131,15 @@ a.pick b{font-size:1.05rem;}
 .case-box .tag{font-size:.72rem;font-weight:600;letter-spacing:.05em;text-transform:uppercase;color:var(--orange);}
 .case-box h3{margin:4px 0 6px;font-size:1.1rem;}
 .case-box p{margin:0;font-size:.95rem;}
+
+/* Preguntas frecuentes dentro de una página */
+.faq-local{border-top:1px solid var(--line);margin:8px 0 10px;}
+.faq-local details{border-bottom:1px solid var(--line);}
+.faq-local summary{list-style:none;cursor:pointer;padding:16px 40px 16px 0;position:relative;font-family:'Space Grotesk';font-weight:600;font-size:1.05rem;color:var(--navy);}
+.faq-local summary::-webkit-details-marker{display:none;}
+.faq-local summary::after{content:'+';position:absolute;right:0;top:50%;transform:translateY(-50%);width:28px;height:28px;border-radius:50%;background:#fff1e3;color:var(--orange);display:grid;place-items:center;font-size:1.2rem;transition:transform .2s;}
+.faq-local details[open] summary::after{transform:translateY(-50%) rotate(45deg);}
+.faq-local details p{padding:0 40px 16px 0;margin:0;}
 
 /* CTA */
 .cta-box{background:var(--navy);color:#fff;border-radius:22px;padding:36px;margin:44px 0 12px;display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;}
