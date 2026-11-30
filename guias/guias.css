@@ -77,6 +77,22 @@ p,li{text-wrap:pretty;}
 .pick b{font-family:'Space Grotesk';font-size:1.25rem;color:var(--navy);line-height:1.15;}
 @media (max-width:600px){ .quick-grid{grid-template-columns:1fr 1fr;} .pick b{font-size:1.08rem;} }
 
+a.pick{transition:border-color .2s, transform .2s;}
+a.pick:hover{border-color:var(--orange);transform:translateY(-2px);}
+a.pick b{font-size:1.05rem;}
+
+/* Bloque de problema: qué ves / por qué pasa / cómo resolverlo */
+.problem{background:var(--white);border:1px solid var(--line);border-radius:16px;padding:22px 24px;margin:16px 0 8px;}
+.problem .lbl{display:block;font-size:.72rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--orange);margin:14px 0 4px;}
+.problem .lbl:first-child{margin-top:0;}
+.problem p{margin:0 0 6px;}
+.problem ul{margin:4px 0 0 20px;}
+.problem li{margin-bottom:6px;}
+.article h2[id]{scroll-margin-top:80px;}
+.note-box{background:#eef2f8;border-radius:14px;padding:18px 20px;margin:18px 0;}
+.note-box strong{display:block;font-family:'Space Grotesk';color:var(--navy);margin-bottom:4px;}
+.note-box p{margin:0;}
+
 .tldr{background:var(--white);border:1px solid var(--line);border-left:4px solid var(--orange);border-radius:14px;padding:20px 22px;margin-bottom:8px;}
 .tldr strong{display:block;font-family:'Space Grotesk';color:var(--navy);margin-bottom:6px;font-size:1.05rem;}
 .tldr p{margin:0;}

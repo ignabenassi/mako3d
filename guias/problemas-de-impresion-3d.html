@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Problemas comunes de impresión 3D: causas y soluciones | Mako 3D</title>
+<meta name="description" content="Warping, falta de adherencia, capas que se separan, hilos, piezas que no dan la medida: por qué pasan y cómo resolverlos en cualquier impresora 3D FDM.">
+<link rel="canonical" href="https://www.mako3d.com.ar/guias/problemas-de-impresion-3d">
+<meta name="theme-color" content="#071d40">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Mako 3D">
+<meta property="og:title" content="Problemas comunes de impresión 3D: causas y soluciones">
+<meta property="og:description" content="Los problemas más frecuentes de la impresión 3D por filamento, por qué pasan y cómo resolverlos, sin importar la marca de tu impresora.">
+<meta property="og:url" content="https://www.mako3d.com.ar/guias/problemas-de-impresion-3d">
+<meta property="og:image" content="https://www.mako3d.com.ar/img/og-mako3d-2026.jpg">
+<meta property="og:locale" content="es_AR">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/img/favicon-180.png">
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-FCPJY449ZR"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-FCPJY449ZR');
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Problemas comunes de impresión 3D: causas y soluciones",
+      "description": "Warping, falta de adherencia, capas que se separan, hilos, piezas que no dan la medida, soportes difíciles y roturas por orientación: por qué pasan y cómo resolverlos en impresoras 3D FDM.",
+      "image": "https://www.mako3d.com.ar/img/og-mako3d-2026.jpg",
+      "inLanguage": "es-AR",
+      "datePublished": "2026-11-30",
+      "dateModified": "2026-11-30",
+      "author": { "@type": "Person", "name": "Ignacio", "worksFor": { "@id": "https://www.mako3d.com.ar/#business" } },
+      "publisher": { "@id": "https://www.mako3d.com.ar/#business" },
+      "mainEntityOfPage": "https://www.mako3d.com.ar/guias/problemas-de-impresion-3d"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://www.mako3d.com.ar/" },
+        { "@type": "ListItem", "position": 2, "name": "Guías", "item": "https://www.mako3d.com.ar/guias/" },
+        { "@type": "ListItem", "position": 3, "name": "Problemas de impresión 3D" }
+      ]
+    }
+  ]
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/guias/guias.css?v=5">
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <nav>
+      <a href="/" class="logo"><img src="/img/logo.png" alt="Mako 3D"></a>
+      <button class="menu-btn" id="menuBtn" aria-label="Abrir menú" aria-expanded="false"><span></span><span></span><span></span></button>
+      <div class="navlinks" id="navLinks">
+        <a href="/#casos">Trabajos</a>
+        <a href="/#servicios">Servicios</a>
+        <a href="/guias/" aria-current="page">Guías</a>
+        <a href="/#faq">Preguntas</a>
+        <a href="/cotizar" class="btn btn-orange">Cotizar online</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="page-head">
+    <div class="wrap">
+      <div class="narrow">
+        <div class="crumbs"><a href="/">Inicio</a><span>›</span><a href="/guias/">Guías</a><span>›</span>Problemas de impresión</div>
+        <h1>Problemas comunes de impresión 3D: causas y soluciones</h1>
+        <p class="lead">Los problemas que más aparecen al imprimir con filamento (FDM), por qué pasan y cómo resolverlos, sin importar la marca de tu impresora. Y cuándo conviene dejar de pelearla y mandar la pieza a imprimir.</p>
+        <div class="meta"><span>Por <b>Ignacio</b>, Mako 3D</span><span>Lectura: 8 min</span></div>
+      </div>
+    </div>
+  </div>
+
+  <article class="article">
+    <div class="wrap"><div class="narrow">
+
+      <div class="quick">
+        <strong class="quick-title">Elegí tu problema</strong>
+        <div class="quick-grid">
+          <a class="pick" href="#warping"><span>Las esquinas se levantan</span><b>Warping</b></a>
+          <a class="pick" href="#adherencia"><span>La primera capa no se pega</span><b>Falta de adherencia</b></a>
+          <a class="pick" href="#capas"><span>La pieza se abre entre capas</span><b>Capas que se separan</b></a>
+          <a class="pick" href="#hilos"><span>Quedan pelos entre partes</span><b>Hilos</b></a>
+          <a class="pick" href="#medidas"><span>No encastra o no da la medida</span><b>Medidas</b></a>
+          <a class="pick" href="#soportes"><span>No salen o dejan marcas</span><b>Soportes</b></a>
+          <a class="pick" href="#orientacion"><span>Se parte con poco esfuerzo</span><b>Orientación</b></a>
+          <a class="pick" href="#mandarla"><span>No sale o no tenés tiempo</span><b>Imprimila en Mako</b></a>
+        </div>
+      </div>
+
+      <div class="note-box">
+        <strong>Antes de tocar la configuración, revisá tres cosas</strong>
+        <p>Que el filamento esté seco, que la cama esté limpia y bien nivelada, y que estés usando las temperaturas que recomienda el fabricante del material. Muchos de los problemas de abajo empiezan por alguna de las tres.</p>
+      </div>
+
+      <h2 id="warping">1. Warping: las esquinas se levantan</h2>
+      <div class="problem">
+        <span class="lbl">Qué ves</span>
+        <p>Las esquinas o los bordes de la pieza se despegan de la cama y se curvan hacia arriba, sobre todo en piezas grandes y planas.</p>
+        <span class="lbl">Por qué pasa</span>
+        <p>El plástico se contrae al enfriarse. Si las capas de arriba se enfrían y tiran, las de abajo se despegan. Pasa más con ABS, ASA y nylon que con PLA o PETG, y empeora con corrientes de aire.</p>
+        <span class="lbl">Cómo resolverlo</span>
+        <ul>
+          <li>Usá la temperatura de cama recomendada para el material.</li>
+          <li>Imprimí sin corrientes de aire; para ABS, ASA y nylon conviene una impresora cerrada.</li>
+          <li>Sumá un borde (brim) alrededor de la pieza para que tenga más agarre.</li>
+          <li>En el diseño, redondeá las esquinas vivas: son las primeras en levantarse.</li>
+          <li>Si el uso lo permite, pasá a un material que contraiga menos, como PETG.</li>
+        </ul>
+      </div>
+
+      <h2 id="adherencia">2. Falta de adherencia: la primera capa no se pega</h2>
+      <div class="problem">
+        <span class="lbl">Qué ves</span>
+        <p>El filamento no se pega a la cama, se arrastra con la boquilla o la pieza se suelta a mitad de la impresión.</p>
+        <span class="lbl">Por qué pasa</span>
+        <p>Casi siempre es la primera capa: cama sucia (la grasa de los dedos alcanza), boquilla demasiado lejos de la cama o cama fría para ese material.</p>
+        <span class="lbl">Cómo resolverlo</span>
+        <ul>
+          <li>Limpiá la cama con alcohol isopropílico y evitá tocarla con los dedos.</li>
+          <li>Revisá la nivelación y la altura de la primera capa: tiene que quedar levemente aplastada, no redonda.</li>
+          <li>Imprimí la primera capa más lenta.</li>
+          <li>Usá la superficie o el adhesivo que recomienda el fabricante para ese material.</li>
+        </ul>
+      </div>
+
+      <h2 id="capas">3. Capas que se separan</h2>
+      <div class="problem">
+        <span class="lbl">Qué ves</span>
+        <p>La pieza se abre en grietas horizontales o se parte justo entre dos capas.</p>
+        <span class="lbl">Por qué pasa</span>
+        <p>Las capas no llegaron a fundirse bien entre sí: temperatura de impresión baja, demasiado ventilador en materiales como ABS, ASA o nylon, corrientes de aire o filamento húmedo.</p>
+        <span class="lbl">Cómo resolverlo</span>
+        <ul>
+          <li>Subí la temperatura de impresión dentro del rango del fabricante.</li>
+          <li>Bajá o apagá el ventilador de capa en ABS, ASA y nylon.</li>
+          <li>Imprimí en un espacio cerrado, sin corrientes de aire.</li>
+          <li>Secá el filamento antes de imprimir, en especial nylon, PETG y TPU, que absorben humedad.</li>
+        </ul>
+      </div>
+
+      <h2 id="hilos">4. Hilos entre partes de la pieza</h2>
+      <div class="problem">
+        <span class="lbl">Qué ves</span>
+        <p>Pelos finos de plástico, como telarañas, entre dos zonas de la pieza.</p>
+        <span class="lbl">Por qué pasa</span>
+        <p>La boquilla gotea material cuando se mueve de un punto a otro sin imprimir. Pasa más con temperatura alta, retracción insuficiente y filamento húmedo; PETG y TPU son los que más lo muestran.</p>
+        <span class="lbl">Cómo resolverlo</span>
+        <ul>
+          <li>Ajustá la retracción (distancia y velocidad) con una pieza de prueba.</li>
+          <li>Bajá la temperatura de impresión de a poco, sin salirte del rango del fabricante.</li>
+          <li>Secá el filamento.</li>
+          <li>Si quedan pocos hilos, se sacan fácil con una pasada rápida de aire caliente.</li>
+        </ul>
+      </div>
+
+      <h2 id="medidas">5. La pieza no da la medida</h2>
+      <div class="problem">
+        <span class="lbl">Qué ves</span>
+        <p>Los agujeros salen más chicos, los encastres no entran o la base queda más ancha que el resto (lo que se llama "pata de elefante").</p>
+        <span class="lbl">Por qué pasa</span>
+        <p>El plástico contrae al enfriarse, la impresora puede estar sacando más material del necesario y la primera capa, aplastada contra la cama, se ensancha. Además, los agujeros chicos tienden a cerrarse.</p>
+        <span class="lbl">Cómo resolverlo</span>
+        <ul>
+          <li>Calibrá el flujo de material de tu impresora.</li>
+          <li>En el diseño, dejá holgura en encastres y agujeros, y probá con una pieza chica antes de imprimir la final.</li>
+          <li>Para la pata de elefante, usá la compensación de primera capa del programa de laminado o hacé un chaflán chico en la base.</li>
+          <li>Si la medida es crítica, conviene diseñar la pieza pensando en impresión 3D desde el principio.</li>
+        </ul>
+      </div>
+
+      <h2 id="soportes">6. Soportes difíciles de sacar</h2>
+      <div class="problem">
+        <span class="lbl">Qué ves</span>
+        <p>Los soportes quedan soldados a la pieza, rompen detalles al sacarlos o dejan la superficie muy marcada.</p>
+        <span class="lbl">Por qué pasa</span>
+        <p>Hay poca separación entre el soporte y la pieza, o la pieza está orientada de forma que necesita soportes en zonas importantes.</p>
+        <span class="lbl">Cómo resolverlo</span>
+        <ul>
+          <li>Aumentá la separación vertical entre el soporte y la pieza en el programa de laminado.</li>
+          <li>Probá soportes tipo árbol, que tocan la pieza en menos puntos.</li>
+          <li>Reorientá la pieza para que las caras que se ven o que trabajan no lleven soporte.</li>
+          <li>En el diseño, evitá voladizos de más de 45° o partí la pieza en dos.</li>
+        </ul>
+      </div>
+
+      <h2 id="orientacion">7. Piezas que se rompen por la orientación</h2>
+      <div class="problem">
+        <span class="lbl">Qué ves</span>
+        <p>Una pieza que parecía firme se parte con poco esfuerzo, siempre en la misma dirección y entre capas.</p>
+        <span class="lbl">Por qué pasa</span>
+        <p>Una pieza impresa por capas es más débil entre capas que a lo largo de ellas. Si la fuerza trabaja justo separando capas, la pieza falla antes.</p>
+        <span class="lbl">Cómo resolverlo</span>
+        <ul>
+          <li>Orientá la pieza para que la carga quede a lo largo de las capas, no separándolas.</li>
+          <li>Sumá perímetros (paredes) antes que relleno: aportan más resistencia.</li>
+          <li>Si la pieza trabaja con esfuerzo, elegí un material más tenaz. Lo explicamos en la <a class="inline" href="/guias/que-material-elegir">guía de materiales</a>.</li>
+        </ul>
+      </div>
+
+      <h2 id="mandarla">Cuándo conviene mandarnos la pieza</h2>
+      <p>Probar y ajustar es parte de imprimir. Pero hay casos en los que no vale la pena seguir probando:</p>
+      <ul>
+        <li><strong>Hay una máquina parada esperando la pieza</strong> y no podés perder días en pruebas.</li>
+        <li><strong>La pieza necesita un material técnico</strong>, como nylon con fibra de vidrio o de carbono, que pide una impresora preparada.</li>
+        <li><strong>Es más grande que tu impresora:</strong> imprimimos hasta 80×80×100 cm en una sola pieza.</li>
+        <li><strong>Necesitás varias unidades iguales</strong> y que todas salgan bien.</li>
+      </ul>
+      <p>Mandanos el archivo o una foto de la pieza y te decimos con qué material y orientación conviene imprimirla. Cada pieza se revisa a mano antes de salir.</p>
+
+      <div class="note-box">
+        <strong>Sobre el servicio técnico de impresoras</strong>
+        <p>En Mako no reparamos impresoras. Si tu impresora tiene una falla mecánica o electrónica, eso lo resuelve el servicio técnico de la marca. Lo que sí hacemos es imprimir la pieza que necesitás mientras tanto.</p>
+      </div>
+
+      <div class="cta-box">
+        <div>
+          <h2>¿No sale? Imprimila con nosotros</h2>
+          <p>Con el archivo, cotizá online al instante. Sin archivo, mandanos una foto.</p>
+        </div>
+        <div class="actions">
+          <a href="/cotizar" class="btn btn-orange">Cotizá online →</a>
+          <a href="https://wa.me/5491158067003?text=Hola%2C%20le%C3%AD%20la%20gu%C3%ADa%20de%20problemas%20de%20impresi%C3%B3n%20y%20quiero%20imprimir%20una%20pieza." target="_blank" rel="noopener noreferrer" class="btn btn-ghost">Mandar foto por WhatsApp</a>
+        </div>
+      </div>
+
+    </div></div>
+  </article>
+
+  <section class="related">
+    <div class="wrap">
+      <h2>Otras guías</h2>
+      <div class="guide-grid">
+        <a class="guide" href="/guias/que-material-elegir">
+          <img src="/img/caso-engranajes.jpg" alt="" loading="lazy">
+          <div class="g-body"><span class="tag">Materiales</span><h3>Qué material elegir</h3><p>PLA, PETG, ASA, nylon y nylon con fibra.</p><span class="go">Leer guía →</span></div>
+        </a>
+        <a class="guide" href="/guias/cuanto-cuesta-imprimir-en-3d">
+          <img src="/img/bandeja.jpg" alt="" loading="lazy">
+          <div class="g-body"><span class="tag">Costos</span><h3>¿Cuánto cuesta imprimir en 3D?</h3><p>Qué define el precio y cómo bajarlo.</p><span class="go">Leer guía →</span></div>
+        </a>
+        <a class="guide" href="/guias/como-pedir-cotizacion">
+          <img src="/img/apoyabrazos-antes-despues.jpg" alt="" loading="lazy">
+          <div class="g-body"><span class="tag">Cotizar</span><h3>Cómo pedir una cotización</h3><p>Qué mandar y qué pasa después.</p><span class="go">Leer guía →</span></div>
+        </a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div><strong style="color:#fff">Mako 3D</strong> · Impresión 3D industrial en CABA · <a href="https://wa.me/5491158067003" target="_blank" rel="noopener noreferrer">+54 9 11 5806-7003</a> · <a href="mailto:info@mako3d.com.ar">info@mako3d.com.ar</a></div>
+    <div><a href="/politica-de-privacidad">Privacidad</a></div>
+  </div>
+</footer>
+
+<script src="/guias/guias.js" defer></script>
+</body>
+</html>
