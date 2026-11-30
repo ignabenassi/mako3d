@@ -28,7 +28,7 @@ img{display:block;max-width:100%;}
 /* NAV */
 header{position:sticky;top:0;z-index:20;background:rgba(7,29,64,.94);backdrop-filter:blur(10px);}
 nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0;position:relative;}
-nav .logo img{height:30px;}
+nav .logo img{height:34px;width:auto;}
 .navlinks{display:flex;gap:28px;align-items:center;color:#c9d6ee;font-size:.92rem;}
 .navlinks a:hover,.navlinks a[aria-current="page"]{color:#fff;}
 .navlinks .btn{padding:9px 18px;font-size:.86rem;color:#fff;}
